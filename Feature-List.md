@@ -26,6 +26,8 @@
 
 ## 6. Comments
 - Users should be able to comment on their group's transactions
+- Users should be able to edit their comments
+- Users should be able to delete their comments
 
 ## 7. *Bonus*: Fake “checkout”
 - Add a "wallet" for each user with their credit card
