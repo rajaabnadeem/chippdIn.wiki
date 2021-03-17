@@ -20,3 +20,7 @@
 - Ability to view a comment
 - Ability to update a comment
 - Ability to delete a comment
+
+## 5. *Bonus*: Fake Checkout
+- Ability to view checkout
+- Ability to create checkout
