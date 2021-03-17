@@ -12,6 +12,7 @@
 - Once an expense is requested, it must be approved by those who owe money
 - Each user's wallet must reflect the updated credit/debit amount
 - Be able to add additional members to the group after creation
+- Be able to edit the group name
 - Be able to delete a group
 
 ## 4. Bills
@@ -19,6 +20,7 @@
 - Users should be able to view an expense
 - Users should be able to approve/dispute charged expenses
 - Users should be able to pay an expense
+- Users should be able to remove an expense while pending approval from others in the group
 - A user's wallet should reflect their updated balance after transactions
 
 ## 5. Transaction History
