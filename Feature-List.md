@@ -6,8 +6,11 @@
 ## 2. New account creation, login, and guest/demo login
 - Users can sign up, sign in, log out
 
-## 3. Friending
-- 
+## 3. Groups
+- Users should be able to create groups with others
+- Users can request and split expenses with others in their group
+- Once an expense is requested, it must be approved by those who owe money
+- Each user's wallet must reflect the updated credit/debit amount
 
 
 ## 4. Bills
@@ -22,10 +25,9 @@
 - Users should be able to view all transactions in a group by all members
 
 ## 6. Comments
-- Users should be able to comment on their friends'/their group's transactions
-
-## 7. *Bonus*: Groups
+- Users should be able to comment on their group's transactions
 
 ## 7. *Bonus*: Fake “checkout”
 - Add a "wallet" for each user with their credit card
 - Run through validations to make sure everything is in order
+
