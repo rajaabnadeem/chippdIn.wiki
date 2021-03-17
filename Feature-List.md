@@ -11,7 +11,8 @@
 - Users can request and split expenses with others in their group
 - Once an expense is requested, it must be approved by those who owe money
 - Each user's wallet must reflect the updated credit/debit amount
-
+- Be able to add additional members to the group after creation
+- Be able to delete a group
 
 ## 4. Bills
 - Users should be able to add an expense
