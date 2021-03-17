@@ -13,7 +13,9 @@
 - Ability to delete a bill
 
 ## 3. Transaction History
-- Ability to view one's transaction history, within a group and otherwise
+- Ability to create transaction history
+- Ability to view transaction history
+- Ability to update transaction history
 
 ## 4. Comments
 - Ability to create a comment
