@@ -4,7 +4,8 @@
 | column name | data type | details |
 | :- | :- | :- |
 | id | integer | not null, primary key |
-| username | varchar(50) | not null |
+| firstName | varchar(50) | not null |
+| lastName | varchar(50) | not null |
 | email | varchar(50) | not null, unique |
 | password | bytea | not null |
 | balance | decimal(20,2) |
