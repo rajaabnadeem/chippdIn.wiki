@@ -1,4 +1,4 @@
-## Welcome to the SplitGuys wiki!
+## Welcome to the chippdIn wiki!
 
 This is an example based off of [SplitWise].
 
