@@ -40,6 +40,7 @@
 | :- | :- | :- |
 | id | integer | not null, primary key |
 | amount | decimal(20,2) | not null |
+| paid | boolean |
 | user_id | integer | not null, foreign key references `Users` (many-to-one relationship) |
 | expense_id | integer | not null, foreign key references `Expenses` (many-to-many relationship) |
 | created_at | date | not null |
