@@ -4,7 +4,7 @@ This is an example based off of [SplitWise].
 
 ## [Database Schema]
 
-Schema of the PostgresQL database
+Schema of the PostgreSQL database
 
 ## [Feature List]
 
