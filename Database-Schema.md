@@ -30,7 +30,8 @@
 | amount | decimal(20,2) | not null |
 | date | date | not null |
 | notes | text | not null |
-| group_id | integer | not null, foreign key references `Group` (many-to-one relationship) |
+| group_id | integer | not null, foreign key references `Groups` (many-to-one relationship) |
+| user_id | integer | not null, foreign key references `Users` (many-to-one relationship) |
 | created_at | date | not null |
 | updated_at | date | not null |
 
@@ -38,6 +39,7 @@
 | column name | data type | details |
 | :- | :- | :- |
 | id | integer | not null, primary key |
+| amount | decimal(20,2) | not null |
 | user_id | integer | not null, foreign key references `Users` (many-to-one relationship) |
 | expense_id | integer | not null, foreign key references `Expenses` (many-to-many relationship) |
 | created_at | date | not null |
