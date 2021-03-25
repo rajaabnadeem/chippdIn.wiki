@@ -15,7 +15,6 @@
 ## 3. Transaction History
 - Ability to create transaction history
 - Ability to view transaction history
-- Ability to update transaction history
 
 ## 4. Comments
 - Ability to create a comment
