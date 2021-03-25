@@ -11,9 +11,9 @@
 - Ability to view a Expenses
 - Ability to delete a Expenses
 
-## 3. Transaction History
-- Ability to create transaction history
-- Ability to view transaction history
+## 3. Transaction
+- Ability to create transaction 
+- Ability to view transaction 
 
 ## 4. Comments
 - Ability to create a comment
