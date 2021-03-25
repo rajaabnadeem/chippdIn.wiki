@@ -6,11 +6,10 @@
 - Ability to update a group
 - Ability to delete a group
 
-## 2. Bills
-- Ability to create a bill
-- Ability to view a bill
-- Ability to update a bill
-- Ability to delete a bill
+## 2. Expenses
+- Ability to create a Expenses
+- Ability to view a Expenses
+- Ability to delete a Expenses
 
 ## 3. Transaction History
 - Ability to create transaction history
